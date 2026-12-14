@@ -1,7 +1,8 @@
 {
   "name": "lifewaypoint",
   "compatibility_date": "2026-12-10",
+  "workers_dev": true,
   "assets": {
-    "directory": "."
+    "directory": "./site"
   }
 }
